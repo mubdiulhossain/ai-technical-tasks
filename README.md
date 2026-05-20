@@ -1,4 +1,4 @@
-# Betopia AI technical task challange
+# AI technical task challange
 
 Six AI related tasks regarding:
 
