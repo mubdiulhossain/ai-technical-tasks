@@ -71,7 +71,7 @@ API Reply:
 
 ```json
 {
-    "reply": "Hi — I'm the SDR for Betopia. Quick 3 questions so I can help: 1) your name, 2) company, 3) main goal or budget. Ready?",
+    "reply": "Hi — I'm the SDR for "X". Quick 3 questions so I can help: 1) your name, 2) company, 3) main goal or budget. Ready?",
     "session_id": "s1"
 }
 ```
